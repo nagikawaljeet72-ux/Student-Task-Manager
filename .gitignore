@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.env
+.venv/
+venv/
+.vscode/
+main_backup.py
+
+desktop.ini
